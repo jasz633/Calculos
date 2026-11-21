@@ -62,7 +62,7 @@ namespace Calculos
             }
             else if (conversao == ConversaoDistancia.MilhasMetros)
             {
-                return ((distancia * 1609.344);
+                return (distancia * 1609.344);
             }
             return -1;
         }
